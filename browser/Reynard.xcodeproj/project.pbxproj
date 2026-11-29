@@ -512,7 +512,7 @@
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = "$(CURRENT_BUILD)";
-				DEVELOPMENT_TEAM = NAR5D6HWAD;
+				DEVELOPMENT_TEAM = J4P48A494G;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Reynard/Resources/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "$(APP_DISPLAY_NAME)";
@@ -555,7 +555,7 @@
 					"-lmozinference",
 					"-Wl,-hidden-lidevice_ffi",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "com.minh-ton.Reynard";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.twcclegg.Reynard";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -583,7 +583,7 @@
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = "$(CURRENT_BUILD)";
-				DEVELOPMENT_TEAM = NAR5D6HWAD;
+				DEVELOPMENT_TEAM = J4P48A494G;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Reynard/Resources/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "$(APP_DISPLAY_NAME)";
@@ -626,7 +626,7 @@
 					"-lmozinference",
 					"-Wl,-hidden-lidevice_ffi",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "com.minh-ton.Reynard";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.twcclegg.Reynard";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -679,7 +679,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = dwarf;
-				DEVELOPMENT_TEAM = NAR5D6HWAD;
+				DEVELOPMENT_TEAM = J4P48A494G;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
@@ -745,7 +745,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				DEVELOPMENT_TEAM = NAR5D6HWAD;
+				DEVELOPMENT_TEAM = J4P48A494G;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
@@ -807,7 +807,7 @@
 					"-lgkcodecs",
 					"-lmozinference",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "com.minh-ton.GeckoView";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.twcclegg.GeckoView";
 				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SKIP_INSTALL = YES;
@@ -864,7 +864,7 @@
 					"-lgkcodecs",
 					"-lmozinference",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "com.minh-ton.GeckoView";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.twcclegg.GeckoView";
 				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SKIP_INSTALL = YES;
@@ -891,7 +891,7 @@
 				CODE_SIGN_ENTITLEMENTS = "$(SRCROOT)/Helper/Entitlements/Reynard-Helper.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = "$(CURRENT_BUILD)";
-				DEVELOPMENT_TEAM = NAR5D6HWAD;
+				DEVELOPMENT_TEAM = J4P48A494G;
 				ENABLE_DEBUG_DYLIB = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Helper/Info.plist;
@@ -919,7 +919,7 @@
 					"-lmozinference",
 					"-Wl,-u,_NSExtensionMain",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "com.minh-ton.Reynard.Helper";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.twcclegg.Reynard.Helper";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -940,7 +940,7 @@
 				CODE_SIGN_ENTITLEMENTS = "$(SRCROOT)/Helper/Entitlements/Reynard-Helper.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = "$(CURRENT_BUILD)";
-				DEVELOPMENT_TEAM = NAR5D6HWAD;
+				DEVELOPMENT_TEAM = J4P48A494G;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Helper/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Reynard Helper";
@@ -967,7 +967,7 @@
 					"-lmozinference",
 					"-Wl,-u,_NSExtensionMain",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "com.minh-ton.Reynard.Helper";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.twcclegg.Reynard.Helper";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -988,7 +988,7 @@
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = "$(CURRENT_BUILD)";
-				DEVELOPMENT_TEAM = NAR5D6HWAD;
+				DEVELOPMENT_TEAM = J4P48A494G;
 				ENABLE_DEBUG_DYLIB = NO;
 				FRAMEWORK_SEARCH_PATHS = "";
 				GENERATE_INFOPLIST_FILE = YES;
@@ -1004,7 +1004,7 @@
 				LIBRARY_SEARCH_PATHS = "";
 				MARKETING_VERSION = "$(CURRENT_VERSION)";
 				OTHER_LDFLAGS = "";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.minh-ton.Reynard.OpenIn";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.twcclegg.Reynard.OpenIn";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SKIP_INSTALL = YES;
@@ -1026,7 +1026,7 @@
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = "$(CURRENT_BUILD)";
-				DEVELOPMENT_TEAM = NAR5D6HWAD;
+				DEVELOPMENT_TEAM = J4P48A494G;
 				FRAMEWORK_SEARCH_PATHS = "";
 				GENERATE_INFOPLIST_FILE = YES;
 				HEADER_SEARCH_PATHS = "";
@@ -1041,7 +1041,7 @@
 				LIBRARY_SEARCH_PATHS = "";
 				MARKETING_VERSION = "$(CURRENT_VERSION)";
 				OTHER_LDFLAGS = "";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.minh-ton.Reynard.OpenIn";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.twcclegg.Reynard.OpenIn";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SKIP_INSTALL = YES;
