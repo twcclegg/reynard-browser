@@ -10,6 +10,7 @@ TARGET="aarch64-apple-ios"
 USE_SCCACHE=false
 AUTO_CLOBBER=false
 DISABLE_JEMALLOC=false
+USE_LD64=false
 
 for arg in "$@"; do
 	case "$arg" in
@@ -21,6 +22,9 @@ for arg in "$@"; do
 			;;
 		--disable-jemalloc)
 			DISABLE_JEMALLOC=true
+			;;
+		--use-ld64)
+			USE_LD64=true
 			;;
 	esac
 done
@@ -58,6 +62,12 @@ fi
 	fi
 	if [ "$DISABLE_JEMALLOC" = true ]; then
 		echo "ac_add_options --disable-jemalloc"
+	fi
+	# The bootstrapped lld cannot read the arm64e.x1 stubs in iOS 27 SDKs. Apple's ld can, but it must
+	# load the bootstrapped clang's libLTO to read its bitcode.
+	if [ "$USE_LD64" = true ]; then
+		echo "ac_add_options --enable-linker=ld64"
+		echo "export LDFLAGS=\"-Wl,-lto_library,\$HOME/.mozbuild/clang/lib/libLTO.dylib\""
 	fi
 	if [ "$AUTO_CLOBBER" = true ]; then
 		echo "mk_add_options AUTOCLOBBER=1"
